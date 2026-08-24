@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>O Mundo dos Carros</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background-color: #121214;
+            color: #e1e1e6;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, #e53935, #1e88e5);
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+
+        main {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .card {
+            background-color: #202024;
+            border-radius: 8px;
+            padding: 25px;
+            margin-bottom: 25px;
+            border: 1px solid #29292e;
+        }
+
+        .card h2 {
+            color: #e53935;
+            margin-bottom: 15px;
+        }
+
+        .car-img {
+            width: 100%;
+            max-height: 400px;
+            object-fit: cover;
+            border-radius: 6px;
+            margin-bottom: 15px;
+            border: 1px solid #29292e;
+        }
+
+        ul {
+            margin-left: 20px;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        .highlight {
+            color: #1e88e5;
+            font-weight: bold;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            border-top: 1px solid #29292e;
+            color: #8d8d99;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>O Mundo dos Automóveis</h1>
+        <p>Aprenda como funcionam e conheça os principais tipos de carros</p>
+    </header>
+
+    <main>
+        <section class="card">
+            <h2>O que é um Automóvel?</h2>
+            <img src="imagens/download.jpeg" alt="Carro Esportivo" class="car-img">
+            <p>
+                O <span class="highlight">carro</span> é um veículo automotor utilizado para o transporte de passageiros e cargas. Desde sua invenção, ele transformou a mobilidade urbana, permitindo viagens rápidas, confortáveis e seguras.
+            </p>
+        </section>
+
+        <section class="card">
+            <h2>Principais Componentes</h2>
+            <img src="imagens/download (1).jpeg" alt="Detalhe do Carro" class="car-img">
+            <ul>
+                <li><strong>Motor:</strong> O coração do veículo, responsável por converter combustível (ou eletricidade) em energia mecânica.</li>
+                <li><strong>Transmissão:</strong> Transmite a força do motor para as rodas, permitindo controle de velocidade e torque.</li>
+                <li><strong>Sistema de Freios:</strong> Garante a segurança, permitindo a redução de velocidade e a parada completa do veículo.</li>
+                <li><strong>Chassi e Suspensão:</strong> Estrutura que suporta o peso e absorve os impactos do solo.</li>
+            </ul>
+        </section>
+
+        <section class="card">
+            <h2>Tipos de Motores</h2>
+            <img src="imagens/download (2).jpeg" alt="Motorização e Design" class="car-img">
+            <ol style="margin-left: 20px;">
+                <li><strong>A Combustão:</strong> Utilizam gasolina, etanol ou diesel para gerar energia por meio de explosões internas.</li>
+                <li><strong>Híbridos:</strong> Combinam um motor a combustão tradicional com um ou mais motores elétricos.</li>
+                <li><strong>Elétricos (EV):</strong> Movidos exclusivamente por baterias recarregáveis, com zero emissão direta de poluentes.</li>
+            </ol>
+        </section>
+    </main>
+
+    <footer>
+        <p>Página Explicativa sobre Carros • Desenvolvida em HTML/CSS</p>
+    </footer>
+
+</body>
+</html>
